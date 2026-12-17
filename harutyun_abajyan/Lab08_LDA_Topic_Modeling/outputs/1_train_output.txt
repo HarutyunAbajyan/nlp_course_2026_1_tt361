@@ -1,0 +1,54 @@
+======================================================================
+PART 1: TRAINING THE LDA MODEL
+======================================================================
+Loaded the first 1000 documents of the 20 Newsgroups training subset (headers, footers and quotes removed), from 20 newsgroups.
+Tokens after preprocessing: 80446 (empty documents: 28)
+Dictionary: 18548 words -> 2544 words after removing words in fewer than 5 documents or in more than 50% of documents
+Bag-of-Words corpus: 1000 documents, 34460 non-zero entries, 30 documents with no remaining words
+Example BoW (first document, first 10 entries): [('addition', 1), ('body', 1), ('called', 1), ('car', 4), ('day', 1), ('door', 1), ('early', 1), ('engine', 1), ('history', 1), ('info', 1)]
+
+Training LDA: num_topics=10, passes=15, alpha='auto', eta='auto', random_state=36111 ...
+Training finished in 9.6 s
+Saved model to      models\lda_model.gensim
+Saved dictionary to models\dictionary.gensim
+
+======================================================================
+DISCOVERED TOPICS (top 15 words)
+======================================================================
+
+Topic 0:
+  father (0.011), son (0.009), jesus (0.009), said (0.009), church (0.008), believe (0.007), people (0.007), greek (0.007), like (0.006), spirit (0.006), holy (0.006), god (0.005), told (0.005), men (0.005), john (0.004)
+
+Topic 1:
+  com (0.018), know (0.014), like (0.010), time (0.008), chip (0.007), phone (0.007), key (0.007), keys (0.007), clipper (0.006), let (0.006), need (0.005), right (0.005), people (0.005), car (0.005), number (0.005)
+
+Topic 2:
+  good (0.029), excellent (0.013), know (0.012), missing (0.011), god (0.010), israel (0.009), truth (0.009), cover (0.008), moral (0.008), believe (0.008), morality (0.007), poster (0.007), fair (0.007), motif (0.006), reason (0.006)
+
+Topic 3:
+  like (0.012), people (0.011), look (0.006), car (0.006), brian (0.005), better (0.005), use (0.005), matter (0.005), right (0.005), time (0.005), isn (0.005), want (0.004), strong (0.004), believe (0.004), year (0.004)
+
+Topic 4:
+  max (0.054), people (0.012), argument (0.012), true (0.010), think (0.010), example (0.008), know (0.008), conclusion (0.007), car (0.005), truth (0.005), windows (0.004), false (0.004), yes (0.004), evidence (0.004), year (0.004)
+
+Topic 5:
+  space (0.012), new (0.008), nasa (0.008), shuttle (0.007), want (0.005), use (0.005), like (0.005), gun (0.005), orbit (0.005), mission (0.005), state (0.005), launch (0.004), said (0.004), earth (0.004), got (0.004)
+
+Topic 6:
+  health (0.019), use (0.014), scsi (0.009), number (0.009), users (0.009), medical (0.008), national (0.008), windows (0.007), software (0.007), april (0.007), reported (0.006), states (0.006), united (0.006), public (0.006), data (0.006)
+
+Topic 7:
+  thanks (0.012), problem (0.011), use (0.011), windows (0.009), program (0.008), card (0.008), know (0.008), mail (0.007), files (0.007), edu (0.007), help (0.007), disk (0.007), memory (0.007), software (0.007), file (0.006)
+
+Topic 8:
+  jesus (0.017), people (0.011), god (0.009), think (0.008), good (0.008), know (0.008), period (0.008), time (0.007), way (0.007), matthew (0.007), play (0.006), like (0.006), power (0.005), says (0.005), things (0.005)
+
+Topic 9:
+  armenian (0.022), armenians (0.018), turkish (0.016), people (0.012), genocide (0.012), soviet (0.009), government (0.009), russian (0.008), turks (0.007), war (0.006), time (0.006), muslim (0.006), team (0.005), year (0.005), world (0.005)
+
+======================================================================
+EXTRA: learned alpha and topic coherence
+======================================================================
+learned alpha (prior weight of each topic): [0.046, 0.052, 0.041, 0.044, 0.053, 0.057, 0.043, 0.078, 0.067, 0.044]
+c_v coherence (higher = more interpretable): mean 0.4501
+  per topic: [0.59, 0.364, 0.356, 0.331, 0.5, 0.242, 0.544, 0.483, 0.419, 0.674]

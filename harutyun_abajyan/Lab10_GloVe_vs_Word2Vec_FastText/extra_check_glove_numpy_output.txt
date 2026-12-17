@@ -1,0 +1,30 @@
+Brown: 56,833 sentences, vocabulary 41,433, co-occurrence entries 1,510,299
+A. glove_numpy (mini-batches) ...
+B. exact glove_python loop ...
+  exact loop: epoch 1/10 done
+  exact loop: epoch 2/10 done
+  exact loop: epoch 3/10 done
+  exact loop: epoch 4/10 done
+  exact loop: epoch 5/10 done
+  exact loop: epoch 6/10 done
+  exact loop: epoch 7/10 done
+  exact loop: epoch 8/10 done
+  exact loop: epoch 9/10 done
+  exact loop: epoch 10/10 done
+
+WordSim-353 Spearman on 324 pairs:  A (glove_numpy) -0.0392   B (exact loop) -0.0382
+agreement of A and B on the same pairs (Spearman of their cosine similarities): 0.9982
+average overlap of the 10 nearest neighbours (A vs B) for 200 frequent words: 0.750
+  A teacher   -> site, movement, writer, commission, rain
+  B teacher   -> site, movement, commission, writer, following
+  A computer  -> aborigines, heavenly, hardest, cardinals, connally
+  B computer  -> aborigines, hardest, lao, connally, heavenly
+  A natural   -> popular, community, marked, growing, theory
+  B natural   -> popular, marked, community, growing, successful
+  A money     -> directed, claim, love, trouble, working
+  B money     -> trouble, broken, place, working, raised
+  A city      -> church, performance, pressure, light, paper
+  B city      -> church, light, pressure, paper, trade
+  A quickly   -> suddenly, killed, helped, changed, worked
+  B quickly   -> killed, passed, suddenly, informed, called
+exit 0

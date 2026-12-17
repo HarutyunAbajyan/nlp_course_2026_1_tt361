@@ -1,0 +1,38 @@
+1. Words 1-40 of every topic (sports words in [brackets])
+
+Topic 0 (Religion: Christianity), sports words in top 40: 0
+  father, son, jesus, said, church, believe, people, greek, like, spirit, holy, god, told, men, john, course, called, came, lord, words, look, near, word, went, human, time, fact, divine, matthew, edu, place, book, post, nature, point, thought, following, faith, world, away
+
+Topic 1 (Encryption & Phones), sports words in top 40: 0
+  com, know, like, time, chip, phone, key, keys, clipper, let, need, right, people, car, number, bit, going, work, think, runs, thing, maybe, old, look, says, heard, point, bike, net, big, scope, edu, driver, sort, said, sun, things, good, happen, request
+
+Topic 2 (Morality & Belief), sports words in top 40: 0
+  good, excellent, know, missing, god, israel, truth, cover, moral, believe, morality, poster, fair, motif, reason, like, land, way, think, absolute, palestinians, included, help, code, civilians, point, type, language, issue, understanding, book, warning, attacks, christian, example, experience, convert, true, islam, created
+
+Topic 3 (General Discussion), sports words in top 40: 0
+  like, people, look, car, brian, better, use, matter, right, time, isn, want, strong, believe, year, technology, engine, times, service, good, defense, miles, going, pain, non, president, problem, point, states, station, think, know, encryption, reason, space, case, national, road, university, sounds
+
+Topic 4 (Debate & Logic), sports words in top 40: 0
+  max, people, argument, true, think, example, know, conclusion, car, truth, windows, false, yes, evidence, year, real, like, god, insurance, thing, way, bible, cars, general, wrong, question, different, belief, valid, things, arguments, possible, problem, absolute, course, time, non, years, religious, point
+
+Topic 5 (Space & NASA), sports words in top 40: 0
+  space, new, nasa, shuttle, want, use, like, gun, orbit, mission, state, launch, said, earth, got, think, data, need, government, people, right, time, program, research, missions, order, applications, note, cost, good, edu, years, force, law, sure, way, mhz, simms, pro, public
+
+Topic 6 (Health & Public Data), sports words in top 40: 0
+  health, use, scsi, number, users, medical, national, windows, software, april, reported, states, united, public, data, persons, report, control, years, security, case, current, com, code, washington, ibm, volume, patients, department, diseases, sex, killed, page, survey, age, systems, package, disease, january, self
+
+Topic 7 (Computers & Software), sports words in top 40: 0
+  thanks, problem, use, windows, program, card, know, mail, files, edu, help, disk, memory, software, file, like, information, time, dos, looking, bit, want, line, machine, image, email, info, video, radius, need, ram, work, images, problems, include, write, display, address, try, send
+
+Topic 8 (Bible & Hockey (mixed)), sports words in top 40: 4
+  jesus, people, god, think, good, know, [period], time, way, matthew, [play], like, [power], says, things, [game], new, use, king, little, course, man, years, david, christian, second, day, better, come, days, group, comes, year, want, great, john, fact, old, sin, far
+
+Topic 9 (Armenian History & Sports), sports words in top 40: 5
+  armenian, armenians, turkish, people, genocide, soviet, government, russian, turks, war, time, muslim, [team], year, world, armenia, today, years, million, population, army, [games], [league], turkey, [players], argic, women, new, killed, kurds, jews, said, children, serdar, city, soldiers, nazi, come, issue, [game]
+
+2. Top topic of every sample over 50 different random initialisations of inference
+  Sample 1: topic 7 (Computers & Software) 50/50 times
+  Sample 2: topic 0 (Religion: Christianity) 50/50 times
+  Sample 3: topic 9 (Armenian History & Sports) 50/50 times
+  Sample 4: topic 3 (General Discussion) 50/50 times
+  Sample 5: topic 8 (Bible & Hockey (mixed)) 50/50 times
