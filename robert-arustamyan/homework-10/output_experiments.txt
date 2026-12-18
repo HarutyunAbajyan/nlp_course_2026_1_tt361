@@ -1,0 +1,56 @@
+Training Word2Vec...
+Training FastText (character n-grams of length 3-6)...
+Loading GloVe vectors...
+
+Word2Vec: 40236 words, vector size 100
+FastText: 40236 words, vector size 100
+GloVe: 40236 words, vector size 100
+
+=== Experiment 1: OOV (out-of-vocabulary) behavior ===
+word            count     Word2Vec            FastText            GloVe
+teachable       0         no vector           vector from n-grams no vector
+unteacher       0         no vector           vector from n-grams no vector
+supercomputer   0         no vector           vector from n-grams no vector
+miscomputation  0         no vector           vector from n-grams no vector
+unnaturally     1         in vocabulary       in vocabulary       in vocabulary
+
+Nearest words to the FastText vectors of the OOV words:
+  teachable: unteachable (0.96), unachievable (0.92), approachable (0.91), affable (0.91), detachable (0.91)
+  unteacher: teacher (0.94), preacher (0.88), unteach (0.88), aeschbacher (0.88), hardener (0.87)
+  supercomputer: computer (0.92), amplifier (0.92), gyrocompass (0.90), iocs (0.89), chlorpromazine (0.89)
+  miscomputation: recomputation (0.97), computation (0.96), triplication (0.96), amalgamation (0.96), menstruation (0.96)
+  unnaturally: naturally (0.97), temporally (0.93), morally (0.91), empirically (0.91), behaviorally (0.91)
+
+=== Experiment 2: rare words ===
+pair                          Word2Vec  FastText  GloVe
+unteachable, teacher          0.685     0.684     -0.903
+recomputation, computation    0.830     0.972     0.897
+unnaturalness, natural        0.623     0.806     -0.896
+
+Times in training data: unteachable 2, teacher 84, recomputation 2, computation 11, unnaturalness 3, natural 160
+
+=== Experiment 3: morphological relationships ===
+Top 5 words most similar to 'teaching':
+  Word2Vec  counseling (0.84), selecting (0.83), publishing (0.83), continuing (0.82), qualifications (0.82)
+  FastText  aching (0.92), preaching (0.91), approaching (0.90), attaching (0.90), bleaching (0.89)
+  GloVe     roads (0.99), physical (0.99), management (0.99), industrial (0.99), scientific (0.99)
+Top 5 words most similar to 'computation':
+  Word2Vec  glossary (0.93), iocs (0.92), paralanguage (0.91), reversible (0.90), maximizes (0.90)
+  FastText  recomputation (0.97), compilation (0.97), complication (0.96), compensation (0.95), consummation (0.95)
+  GloVe     reminding (0.96), thrift (0.96), bathing (0.96), mountainous (0.96), narrower (0.96)
+
+Mean similarity between the words of one family:
+family                        Word2Vec  FastText  GloVe
+teach                         0.679     0.731     -0.140
+compute                       0.782     0.800     0.252
+
+=== Experiment 4: morphological analogies ===
+teacher : teaching = computer : ?
+  Word2Vec  lookup (0.83), manifold (0.83), activation (0.81)
+  FastText  computing (0.89), compiling (0.83), composing (0.83)
+  GloVe     commissioner (0.96), aspirations (0.95), workings (0.95)
+natural : naturally = quick : ?
+  Word2Vec  argiento (0.70), nadine (0.69), hetman (0.69)
+  FastText  quickly (0.88), sickly (0.83), quickie (0.82)
+  GloVe     got (0.95), looks (0.94), bought (0.94)
+

@@ -1,0 +1,4 @@
+gensim
+nltk
+numpy
+glove_python_binary; python_version < "3.9" and sys_platform != "darwin"

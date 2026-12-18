@@ -1,0 +1,7 @@
+Brown sentences: 56766, added test sentences: 14
+Tokens: 981853, unique words: 40236
+OOV test word 'teachable': not in the training data
+OOV test word 'unteacher': not in the training data
+OOV test word 'supercomputer': not in the training data
+OOV test word 'miscomputation': not in the training data
+OOV test word 'unnaturally': already in the Brown corpus

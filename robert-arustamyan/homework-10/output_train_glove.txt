@@ -1,0 +1,6 @@
+Training sentences: 56780, tokens: 981853
+GloVe: vector_size=100, window=5, learning_rate=0.05, epochs=10, min_count=1
+Backend: glove_python_binary package
+Co-occurrence matrix: 40236 words, 1639508 non-zero pairs
+Training took 16 seconds
+Saved 40236 vectors of size 100 to 'models/glove_vectors.txt'
