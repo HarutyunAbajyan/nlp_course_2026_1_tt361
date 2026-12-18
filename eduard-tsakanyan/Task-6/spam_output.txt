@@ -1,0 +1,11 @@
+Dataset: 5572 SMS
+Training set: 4457 | Test set: 1115
+Accuracy: 98.03% (1093/1115)
+Actual / predicted       ham    spam
+ham                     980       0
+spam                     22     113
+Spam recall: 83.70%
+
+New messages:
+ham: Please send me the homework after lunch.
+spam: Claim your free prize. Call now!

@@ -1,0 +1,21 @@
+Initial word probabilities:
+and: 0.300
+because: 0.050
+had: 0.050
+i: 0.150
+in: 0.050
+oh: 0.050
+somewhere: 0.050
+then: 0.050
+though: 0.050
+to: 0.050
+two: 0.100
+yet: 0.050
+First-order contexts: 94
+Second-order contexts: 118
+
+Generated stanza:
+Somewhere ages and ages hence
+In a wood and i
+Had trodden black
+Oh i kept the first for another day
