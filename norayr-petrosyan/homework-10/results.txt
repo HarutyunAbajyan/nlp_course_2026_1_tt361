@@ -1,0 +1,150 @@
+Homework 10 - GloVe vs Word2Vec vs FastText
+
+Run from this folder
+--------------------
+python3 -m pip install -r requirements.txt
+python3 Homework_10.py
+python3 Homework_10.py --evaluate
+
+The first command downloads the Brown corpus through NLTK if needed, trains
+the three models, saves them in models/ and runs the four experiments.
+The second command reruns the experiments on the saved models.
+
+Training data
+-------------
+All Brown sentences plus 17 added sentences in six groups: the teach,
+compute and natural families, and the rare words unteachable, recomputation
+and unnaturalness. Words are lowercased and only alphabetic tokens are kept.
+The five OOV test words are not used in the added sentences.
+
+Settings
+--------
+All three models use 100 dimensions, window 5, 10 epochs and min_count 1.
+Word2Vec and FastText use Skip-gram with negative sampling. FastText uses
+character n-grams of length 3 to 6. I used seed 42 and 4 workers, so
+Word2Vec and FastText scores can change slightly between runs.
+
+glove_python_binary has no package for Python 3.13 on macOS, and
+glove_python 0.1.0 does not compile there (no OpenMP in Apple clang).
+The script uses that library when it is installed. Otherwise it builds the
+same co-occurrence counts (a pair d words apart adds 1/d) and runs the same
+AdaGrad updates: learning rate 0.05, x_max 100, alpha 0.75. Each GloVe
+vector is the word vector plus the context vector, as in the paper.
+
+Output
+------
+Training sentences: 56,783 (Brown + 17 added sentences)
+Word tokens: 981,855
+Distinct words: 40,236
+
+Word2Vec trained
+FastText trained
+GloVe library: not installed, using the NumPy version below
+GloVe co-occurrence pairs: 2,849,649
+  epoch  1: mean weighted loss 0.0260
+  epoch  2: mean weighted loss 0.0156
+  epoch  3: mean weighted loss 0.0133
+  epoch  4: mean weighted loss 0.0117
+  epoch  5: mean weighted loss 0.0106
+  epoch  6: mean weighted loss 0.0099
+  epoch  7: mean weighted loss 0.0094
+  epoch  8: mean weighted loss 0.0090
+  epoch  9: mean weighted loss 0.0087
+  epoch 10: mean weighted loss 0.0085
+GloVe trained
+
+Experiment 1 - OOV words
+  teachable
+    Word2Vec  no vector
+    FastText  vector built from character n-grams, nearest: unteachable (0.950), invaluable (0.912), unachievable (0.908)
+    GloVe     no vector
+  unteacher
+    Word2Vec  no vector
+    FastText  vector built from character n-grams, nearest: teacher (0.927), unteach (0.882), aeschbacher (0.872)
+    GloVe     no vector
+  supercomputer
+    Word2Vec  no vector
+    FastText  vector built from character n-grams, nearest: computer (0.920), amplifier (0.900), compiler (0.894)
+    GloVe     no vector
+  miscomputation
+    Word2Vec  no vector
+    FastText  vector built from character n-grams, nearest: recomputation (0.969), computation (0.967), elucidation (0.963)
+    GloVe     no vector
+  unnaturally
+    Word2Vec  in the vocabulary (seen in training)
+    FastText  in the vocabulary (seen in training)
+    GloVe     in the vocabulary (seen in training)
+
+Experiment 2 - rare words (cosine similarity)
+  pair                            Word2Vec  FastText     GloVe
+  unteachable (2x) - teacher         0.607     0.641    -0.962
+  recomputation (2x) - computation     0.866     0.969     0.966
+  unnaturalness (3x) - natural       0.639     0.798    -0.907
+
+Experiment 3 - five most similar words
+  teaching
+    Word2Vec  courses (0.820), exhibits (0.814), counseling (0.812), scholarship (0.807), qualifications (0.806)
+    FastText  aching (0.923), preaching (0.902), beaching (0.880), bleaching (0.876), teachings (0.873)
+    GloVe     powers (0.991), security (0.990), musical (0.990), domestic (0.990), anxiety (0.990)
+  computation
+    Word2Vec  iocs (0.920), deriving (0.917), iocsixg (0.917), drdw (0.916), modification (0.912)
+    FastText  recomputation (0.969), compilation (0.962), compensation (0.947), complication (0.942), commutation (0.933)
+    GloVe     bald (0.994), roasted (0.993), exchanges (0.993), behavioral (0.993), metrical (0.993)
+
+Experiment 4 - analogies (b - a + c, top 3)
+  teacher : teaching = computer : ?   (expected computing)
+    Word2Vec  manifold (0.799), speeds (0.777), rinsing (0.767)   first is computing: no
+    FastText  computing (0.882), compiling (0.818), consuming (0.808)   first is computing: yes
+    GloVe     van (0.985), verbal (0.984), purchasing (0.982)   first is computing: no
+  natural : naturally = quick : ?   (expected quickly)
+    Word2Vec  nadine (0.687), porter (0.686), fix (0.684)   first is quickly: no
+    FastText  quickly (0.853), quickie (0.806), sickly (0.783)   first is quickly: yes
+    GloVe     suddenly (0.984), quickly (0.983), bought (0.983)   first is quickly: no
+
+What the results show
+---------------------
+1. OOV. Word2Vec and GloVe have no vector for a word they never saw.
+FastText builds one from character n-grams, and the neighbours make sense:
+supercomputer is closest to computer, unteacher to teacher, miscomputation
+to recomputation. unnaturally is not OOV here: it occurs once in Brown,
+and with min_count 1 all three models keep it.
+
+2. Rare words. FastText gives the highest similarity for all three pairs,
+because unteachable shares n-grams such as "teach" with teacher. Word2Vec
+only has the two or three sentences where each rare word appears. GloVe
+after 10 epochs gives negative scores for two pairs, which is not useful.
+
+3. Similar words. FastText neighbours look alike in spelling (teaching:
+preaching, teachings; computation: recomputation, compilation), not
+always in meaning (aching, bleaching). Word2Vec neighbours share topic:
+teaching is near courses, counseling and scholarship. computation occurs
+only 10 times, so its Word2Vec neighbours are mostly noise from technical
+texts. The GloVe neighbours are unrelated words, all with scores near 0.99.
+
+4. Analogies. Only FastText finds both answers (computing and quickly),
+helped by the shared endings -ing and -ly. GloVe ranks quickly second for
+the second analogy. Word2Vec finds neither.
+
+GloVe with 10 epochs
+--------------------
+The GloVe scores near 0.99 mean that after 10 epochs most vectors still
+point in nearly the same direction. Brown has about one million words and
+most word pairs occur only a few times, so their weight in the loss is
+small and the updates are slow. The loss was still falling at epoch 10.
+
+To check that this is undertraining and not a bug, I ran
+python3 Homework_10.py --glove-epochs 50 once. The loss went from 0.0085
+to 0.0045, and the GloVe results changed as follows:
+
+  unteachable - teacher       -0.962 -> -0.555
+  recomputation - computation  0.966 ->  0.769
+  unnaturalness - natural     -0.907 -> -0.160
+  teaching: handling (0.841), standards (0.837), personnel (0.832),
+            christian (0.824), scientific (0.813)
+  analogies: neither answer in the top 3
+
+The vectors spread out, and teaching moves closer to related nouns, but the
+results are still weaker than Word2Vec and FastText on this corpus. GloVe
+counts the whole corpus at once, so it needs more text and more epochs
+than this task gives it. It also has no subword information, so it cannot
+help with OOV or rare words.
