@@ -1,0 +1,10 @@
+Total messages: 5572
+Train: 4457 | Test: 1115
+Accuracy: 97.49% (1087/1115)
+           predicted ham   predicted spam
+ham                 959                0
+spam                 28              128
+
+Examples:
+ham: Can we meet after class?
+spam: Congratulations! Claim your free cash prize now!
