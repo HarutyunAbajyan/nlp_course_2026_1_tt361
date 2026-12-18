@@ -1,0 +1,4 @@
+data/
+models/
+*.7z
+.ipynb_checkpoints/
