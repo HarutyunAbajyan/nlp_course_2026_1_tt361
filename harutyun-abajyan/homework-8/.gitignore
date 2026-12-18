@@ -1,0 +1,3 @@
+models/*.gensim
+models/*.gensim.*
+__pycache__/

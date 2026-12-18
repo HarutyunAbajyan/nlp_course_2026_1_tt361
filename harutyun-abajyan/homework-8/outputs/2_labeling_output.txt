@@ -1,0 +1,273 @@
+======================================================================
+PART 2: TOPIC LABELING
+======================================================================
+Model has 10 topics. Top 20 words of every topic:
+
+Topic 0:
+   1. father          0.0110
+   2. son             0.0091
+   3. jesus           0.0091
+   4. said            0.0090
+   5. church          0.0078
+   6. believe         0.0075
+   7. people          0.0074
+   8. greek           0.0072
+   9. like            0.0062
+  10. spirit          0.0060
+  11. holy            0.0057
+  12. god             0.0048
+  13. told            0.0048
+  14. men             0.0047
+  15. john            0.0045
+  16. course          0.0042
+  17. called          0.0042
+  18. came            0.0041
+  19. lord            0.0040
+  20. words           0.0039
+
+Topic 1:
+   1. com             0.0184
+   2. know            0.0135
+   3. like            0.0102
+   4. time            0.0075
+   5. chip            0.0072
+   6. phone           0.0067
+   7. key             0.0067
+   8. keys            0.0066
+   9. clipper         0.0062
+  10. let             0.0059
+  11. need            0.0055
+  12. right           0.0054
+  13. people          0.0054
+  14. car             0.0053
+  15. number          0.0052
+  16. bit             0.0051
+  17. going           0.0049
+  18. work            0.0044
+  19. think           0.0044
+  20. runs            0.0044
+
+Topic 2:
+   1. good            0.0291
+   2. excellent       0.0130
+   3. know            0.0116
+   4. missing         0.0107
+   5. god             0.0105
+   6. israel          0.0092
+   7. truth           0.0087
+   8. cover           0.0085
+   9. moral           0.0080
+  10. believe         0.0077
+  11. morality        0.0074
+  12. poster          0.0071
+  13. fair            0.0066
+  14. motif           0.0064
+  15. reason          0.0061
+  16. like            0.0057
+  17. land            0.0054
+  18. way             0.0051
+  19. think           0.0048
+  20. absolute        0.0047
+
+Topic 3:
+   1. like            0.0125
+   2. people          0.0106
+   3. look            0.0059
+   4. car             0.0058
+   5. brian           0.0055
+   6. better          0.0048
+   7. use             0.0046
+   8. matter          0.0046
+   9. right           0.0046
+  10. time            0.0045
+  11. isn             0.0045
+  12. want            0.0043
+  13. strong          0.0040
+  14. believe         0.0040
+  15. year            0.0040
+  16. technology      0.0040
+  17. engine          0.0038
+  18. times           0.0037
+  19. service         0.0035
+  20. good            0.0035
+
+Topic 4:
+   1. max             0.0536
+   2. people          0.0123
+   3. argument        0.0123
+   4. true            0.0102
+   5. think           0.0097
+   6. example         0.0076
+   7. know            0.0075
+   8. conclusion      0.0070
+   9. car             0.0050
+  10. truth           0.0046
+  11. windows         0.0044
+  12. false           0.0043
+  13. yes             0.0043
+  14. evidence        0.0041
+  15. year            0.0038
+  16. real            0.0036
+  17. like            0.0036
+  18. god             0.0034
+  19. insurance       0.0034
+  20. thing           0.0034
+
+Topic 5:
+   1. space           0.0118
+   2. new             0.0083
+   3. nasa            0.0081
+   4. shuttle         0.0073
+   5. want            0.0052
+   6. use             0.0051
+   7. like            0.0047
+   8. gun             0.0046
+   9. orbit           0.0046
+  10. mission         0.0046
+  11. state           0.0046
+  12. launch          0.0044
+  13. said            0.0044
+  14. earth           0.0044
+  15. got             0.0042
+  16. think           0.0039
+  17. data            0.0038
+  18. need            0.0038
+  19. government      0.0037
+  20. people          0.0036
+
+Topic 6:
+   1. health          0.0192
+   2. use             0.0144
+   3. scsi            0.0091
+   4. number          0.0085
+   5. users           0.0085
+   6. medical         0.0083
+   7. national        0.0081
+   8. windows         0.0072
+   9. software        0.0069
+  10. april           0.0065
+  11. reported        0.0064
+  12. states          0.0061
+  13. united          0.0058
+  14. public          0.0058
+  15. data            0.0055
+  16. persons         0.0054
+  17. report          0.0051
+  18. control         0.0051
+  19. years           0.0051
+  20. security        0.0051
+
+Topic 7:
+   1. thanks          0.0124
+   2. problem         0.0111
+   3. use             0.0107
+   4. windows         0.0086
+   5. program         0.0078
+   6. card            0.0076
+   7. know            0.0076
+   8. mail            0.0072
+   9. files           0.0070
+  10. edu             0.0070
+  11. help            0.0068
+  12. disk            0.0066
+  13. memory          0.0066
+  14. software        0.0066
+  15. file            0.0064
+  16. like            0.0064
+  17. information     0.0063
+  18. time            0.0061
+  19. dos             0.0060
+  20. looking         0.0059
+
+Topic 8:
+   1. jesus           0.0166
+   2. people          0.0107
+   3. god             0.0093
+   4. think           0.0084
+   5. good            0.0082
+   6. know            0.0080
+   7. period          0.0077
+   8. time            0.0075
+   9. way             0.0069
+  10. matthew         0.0068
+  11. play            0.0063
+  12. like            0.0060
+  13. power           0.0055
+  14. says            0.0053
+  15. things          0.0053
+  16. game            0.0053
+  17. new             0.0049
+  18. use             0.0048
+  19. king            0.0045
+  20. little          0.0045
+
+Topic 9:
+   1. armenian        0.0223
+   2. armenians       0.0184
+   3. turkish         0.0159
+   4. people          0.0122
+   5. genocide        0.0119
+   6. soviet          0.0093
+   7. government      0.0086
+   8. russian         0.0078
+   9. turks           0.0070
+  10. war             0.0064
+  11. time            0.0060
+  12. muslim          0.0056
+  13. team            0.0054
+  14. year            0.0053
+  15. world           0.0050
+  16. armenia         0.0048
+  17. today           0.0047
+  18. years           0.0047
+  19. million         0.0047
+  20. population      0.0046
+
+----------------------------------------------------------------------
+Enter a meaningful name for every topic (e.g. Technology, Sports, Politics).
+
+Topic 0: father, son, jesus, said, church, believe, people, greek, like, spirit
+Name for topic 0 (press Enter to keep 'Topic 0'):   -> topic 0 = 'Religion: Christianity'
+
+Topic 1: com, know, like, time, chip, phone, key, keys, clipper, let
+Name for topic 1 (press Enter to keep 'Topic 1'):   -> topic 1 = 'Encryption & Phones'
+
+Topic 2: good, excellent, know, missing, god, israel, truth, cover, moral, believe
+Name for topic 2 (press Enter to keep 'Topic 2'):   -> topic 2 = 'Morality & Belief'
+
+Topic 3: like, people, look, car, brian, better, use, matter, right, time
+Name for topic 3 (press Enter to keep 'Topic 3'):   -> topic 3 = 'General Discussion'
+
+Topic 4: max, people, argument, true, think, example, know, conclusion, car, truth
+Name for topic 4 (press Enter to keep 'Topic 4'):   -> topic 4 = 'Debate & Logic'
+
+Topic 5: space, new, nasa, shuttle, want, use, like, gun, orbit, mission
+Name for topic 5 (press Enter to keep 'Topic 5'):   -> topic 5 = 'Space & NASA'
+
+Topic 6: health, use, scsi, number, users, medical, national, windows, software, april
+Name for topic 6 (press Enter to keep 'Topic 6'):   -> topic 6 = 'Health & Public Data'
+
+Topic 7: thanks, problem, use, windows, program, card, know, mail, files, edu
+Name for topic 7 (press Enter to keep 'Topic 7'):   -> topic 7 = 'Computers & Software'
+
+Topic 8: jesus, people, god, think, good, know, period, time, way, matthew
+Name for topic 8 (press Enter to keep 'Topic 8'):   -> topic 8 = 'Bible & Hockey (mixed)'
+
+Topic 9: armenian, armenians, turkish, people, genocide, soviet, government, russian, turks, war
+Name for topic 9 (press Enter to keep 'Topic 9'):   -> topic 9 = 'Armenian History & Sports'
+
+Saved topic labels to models\topic_labels.json
+
+======================================================================
+SUMMARY OF TOPICS
+======================================================================
+  Topic 0: Religion: Christianity       | father, son, jesus, said, church, believe, people, greek
+  Topic 1: Encryption & Phones          | com, know, like, time, chip, phone, key, keys
+  Topic 2: Morality & Belief            | good, excellent, know, missing, god, israel, truth, cover
+  Topic 3: General Discussion           | like, people, look, car, brian, better, use, matter
+  Topic 4: Debate & Logic               | max, people, argument, true, think, example, know, conclusion
+  Topic 5: Space & NASA                 | space, new, nasa, shuttle, want, use, like, gun
+  Topic 6: Health & Public Data         | health, use, scsi, number, users, medical, national, windows
+  Topic 7: Computers & Software         | thanks, problem, use, windows, program, card, know, mail
+  Topic 8: Bible & Hockey (mixed)       | jesus, people, god, think, good, know, period, time
+  Topic 9: Armenian History & Sports    | armenian, armenians, turkish, people, genocide, soviet, government, russian

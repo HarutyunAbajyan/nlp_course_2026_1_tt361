@@ -1,0 +1,146 @@
+
+==============================================================================
+A  1,000 docs, no lemmatization: 1,000 documents, dictionary 2,544 words, trained in 13 s
+==============================================================================
+  Topic 0: father, son, jesus, said, church, believe, people, greek, like, spirit
+  Topic 1: com, know, like, time, chip, phone, key, keys, clipper, let
+  Topic 2: good, excellent, know, missing, god, israel, truth, cover, moral, believe
+  Topic 3: like, people, look, car, brian, better, use, matter, right, time
+  Topic 4: max, people, argument, true, think, example, know, conclusion, car, truth
+  Topic 5: space, new, nasa, shuttle, want, use, like, gun, orbit, mission   <- space topic
+  Topic 6: health, use, scsi, number, users, medical, national, windows, software, april
+  Topic 7: thanks, problem, use, windows, program, card, know, mail, files, edu
+  Topic 8: jesus, people, god, think, good, know, period, time, way, matthew
+  Topic 9: armenian, armenians, turkish, people, genocide, soviet, government, russian, turks, war
+  Samples (top topic, its probability, its top 8 words):
+   1 graphics card        topic 7 p=0.527 | thanks, problem, use, windows, program, card, know, mail
+     known words (10): new, graphics, card, performance, handle, resolution, easily, love, frame, rates
+   2 exoplanet            topic 0 p=0.517 | father, son, jesus, said, church, believe, people, greek
+     known words (8): new, star, research, team, published, nature, journal, provide
+   3 basketball           topic 9 p=0.949 | armenian, armenians, turkish, people, genocide, soviet, government, russian
+     known words (9): team, won, final, game, players, fans, team, title, years
+   4 Congress/healthcare  topic 3 p=0.636 | like, people, look, car, brian, better, use, matter
+     known words (12): congress, passed, new, president, expected, sign, week, policy, affect, millions, citizens, country
+   5 Italian cooking      topic 8 p=0.557 | jesus, people, god, think, good, know, period, time
+     known words (5): love, food, home, favorite, difference
+
+==============================================================================
+B  1,000 docs, + lemmatization: 1,000 documents, dictionary 2,198 words, trained in 21 s
+==============================================================================
+  Topic 0: play, period, think, power, bite, year, scsi, chip, know, second
+  Topic 1: use, problem, file, image, need, think, data, want, know, like
+  Topic 2: know, com, post, time, edu, like, list, thank, mail, year
+  Topic 3: jesus, god, know, people, come, argument, think, christian, doe, believe
+  Topic 4: armenian, people, good, car, turkish, genocide, russian, time, soviet, war
+  Topic 5: greek, state, kill, father, people, son, gun, spirit, law, weapon
+  Topic 6: game, use, new, thank, buy, like, come, ask, good, card
+  Topic 7: run, key, like, look, think, thing, know, use, new, team
+  Topic 8: max, space, nasa, shuttle, mission, window, launch, orbit, program, flight   <- space topic
+  Topic 9: use, health, year, window, user, number, disease, medical, state, report
+  Samples (top topic, its probability, its top 8 words):
+   1 graphics card        topic 9 p=0.438 | use, health, year, window, user, number, disease, medical
+     known words (17): new, graphic, card, deliver, amaze, performance, game, handle, resolution, easily, ray, trace, enable, love, improve, frame, rate
+   2 exoplanet            topic 8 p=0.831 | max, space, nasa, shuttle, mission, window, launch, orbit
+     known words (10): scientist, new, orbit, star, research, team, publish, nature, journal, provide
+   3 basketball           topic 2 p=0.734 | know, com, post, time, edu, like, list, thank
+     known words (9): team, win, final, game, player, fan, team, title, year
+   4 Congress/healthcare  topic 4 p=0.615 | armenian, people, good, car, turkish, genocide, russian, time
+     known words (13): congress, pass, new, regard, president, expect, sign, week, policy, affect, million, citizen, country
+   5 Italian cooking      topic 6 p=0.394 | game, use, new, thank, buy, like, come, ask
+     known words (5): love, food, home, favorite, difference
+
+==============================================================================
+C  11,314 docs, no lemmatization: 11,314 documents, dictionary 15,383 words, trained in 65 s
+==============================================================================
+  Topic 0: people, government, use, think, know, president, like, going, law, public
+  Topic 1: edu, com, available, mail, information, ftp, list, send, data, email
+  Topic 2: drive, card, like, use, know, thanks, scsi, disk, new, hard
+  Topic 3: god, people, think, know, like, believe, jesus, time, right, way
+  Topic 4: space, car, time, like, new, went, earth, nasa, know, years   <- space topic
+  Topic 5: people, israel, armenian, war, said, jews, armenians, turkish, israeli, government
+  Topic 6: max, bhj, giz, chz, qax, rlk, msg, bxn, air, nrhj
+  Topic 7: game, team, year, games, play, hockey, season, league, players, good
+  Topic 8: key, entry, file, ripem, output, number, program, section, use, keys
+  Topic 9: windows, use, window, problem, program, like, dos, file, files, know
+  Samples (top topic, its probability, its top 8 words):
+   1 graphics card        topic 2 p=0.784 | drive, card, like, use, know, thanks, scsi, disk
+     known words (15): new, graphics, card, amazing, performance, handle, resolution, easily, ray, tracing, enabled, love, improved, frame, rates
+   2 exoplanet            topic 0 p=0.389 | people, government, use, think, know, president, like, going
+     known words (18): scientists, discovered, new, orbiting, distant, star, zone, research, team, published, findings, nature, journal, discovery, provide, insights, planetary, formation
+   3 basketball           topic 7 p=0.776 | game, team, year, games, play, hockey, season, league
+     known words (14): basketball, team, won, championship, incredible, final, game, players, celebrated, fans, stadium, team, title, years
+   4 Congress/healthcare  topic 0 p=0.913 | people, government, use, think, know, president, like, going
+     known words (14): congress, passed, new, reform, president, expected, sign, legislation, week, policy, affect, millions, citizens, country
+   5 Italian cooking      topic 3 p=0.251 | god, people, think, know, like, believe, jesus, time
+     known words (12): love, cooking, italian, food, home, pizza, favorite, dishes, fresh, ingredients, difference, authentic
+
+==============================================================================
+D  11,314 docs, + lemmatization: 11,314 documents, dictionary 11,671 words, trained in 83 s
+==============================================================================
+  Topic 0: key, year, space, chip, game, think, encryption, use, team, win   <- space topic
+  Topic 1: max, game, team, play, hockey, bhj, giz, season, player, chz
+  Topic 2: entry, book, science, section, test, rule, source, program, output, file
+  Topic 3: state, gun, people, use, government, law, right, weapon, american, case
+  Topic 4: people, armenian, know, time, year, come, think, work, tell, kill
+  Topic 5: god, think, people, know, believe, doe, jesus, christian, mean, like
+  Topic 6: use, file, window, program, image, run, set, display, application, version
+  Topic 7: edu, mail, com, post, information, list, send, available, include, university
+  Topic 8: like, car, time, use, good, think, look, know, thing, work
+  Topic 9: drive, use, card, disk, thank, know, work, problem, driver, mac
+  Samples (top topic, its probability, its top 8 words):
+   1 graphics card        topic 9 p=0.652 | drive, use, card, disk, thank, know, work, problem
+     known words (17): new, graphic, card, deliver, amaze, performance, game, handle, resolution, easily, ray, trace, enable, love, improve, frame, rate
+   2 exoplanet            topic 2 p=0.495 | entry, book, science, section, test, rule, source, program
+     known words (17): scientist, discover, new, orbit, distant, star, zone, research, team, publish, nature, journal, discovery, provide, insight, planetary, formation
+   3 basketball           topic 1 p=0.398 | max, game, team, play, hockey, bhj, giz, season
+     known words (14): basketball, team, win, championship, incredible, final, game, player, celebrate, fan, stadium, team, title, year
+   4 Congress/healthcare  topic 3 p=0.929 | state, gun, people, use, government, law, right, weapon
+     known words (15): congress, pass, new, regard, reform, president, expect, sign, legislation, week, policy, affect, million, citizen, country
+   5 Italian cooking      topic 8 p=0.301 | like, car, time, use, good, think, look, know
+     known words (13): love, cook, italian, food, home, pizza, favorite, dish, fresh, ingredient, difference, authentic, recipe
+
+==============================================================================
+E  11,314 docs, + lemmatization, 20 topics: 11,314 documents, dictionary 11,671 words, trained in 87 s
+==============================================================================
+  Topic 0: people, think, government, year, president, want, know, work, time, american
+  Topic 1: god, people, believe, think, doe, know, belief, mean, christian, church
+  Topic 2: book, copy, new, appear, cover, reference, art, theory, black, good
+  Topic 3: gun, state, law, right, use, crime, weapon, firearm, control, case
+  Topic 4: know, come, people, time, think, like, tell, day, start, want
+  Topic 5: jesus, god, israel, israeli, jew, christian, christ, come, arab, law
+  Topic 6: window, use, file, program, display, run, set, problem, color, application
+  Topic 7: edu, file, available, include, ftp, software, image, version, program, information
+  Topic 8: think, like, point, thing, know, use, doe, post, time, mean
+  Topic 9: car, good, like, use, buy, price, look, new, sell, bike
+  Topic 10: edu, com, mail, post, thank, send, email, address, reply, list
+  Topic 11: game, team, play, win, year, player, season, hockey, score, league
+  Topic 12: space, nasa, research, launch, center, year, earth, use, satellite, report   <- space topic
+  Topic 13: new, wire, san, april, city, grind, york, neutral, red, east
+  Topic 14: armenian, war, people, turkish, turkey, kill, russian, attack, village, turk
+  Topic 15: key, use, chip, encryption, clipper, bite, public, security, number, information
+  Topic 16: drive, use, card, disk, driver, scsi, work, mac, problem, bite
+  Topic 17: greek, nazi, german, book, germany, greece, history, islam, turkish, jew
+  Topic 18: max, bhj, giz, chz, qax, rlk, bxn, air, nrhj, okz
+  Topic 19: entry, file, program, output, section, rule, line, build, use, number
+  Samples (top topic, its probability, its top 8 words):
+   1 graphics card        topic 9 p=0.382 | car, good, like, use, buy, price, look, new
+     known words (17): new, graphic, card, deliver, amaze, performance, game, handle, resolution, easily, ray, trace, enable, love, improve, frame, rate
+   2 exoplanet            topic 12 p=0.724 | space, nasa, research, launch, center, year, earth, use
+     known words (17): scientist, discover, new, orbit, distant, star, zone, research, team, publish, nature, journal, discovery, provide, insight, planetary, formation
+   3 basketball           topic 11 p=0.640 | game, team, play, win, year, player, season, hockey
+     known words (14): basketball, team, win, championship, incredible, final, game, player, celebrate, fan, stadium, team, title, year
+   4 Congress/healthcare  topic 0 p=0.688 | people, think, government, year, president, want, know, work
+     known words (15): congress, pass, new, regard, reform, president, expect, sign, legislation, week, policy, affect, million, citizen, country
+   5 Italian cooking      topic 4 p=0.361 | know, come, people, time, think, like, tell, day
+     known words (13): love, cook, italian, food, home, pizza, favorite, dish, fresh, ingredient, difference, authentic, recipe
+
+==============================================================================
+SUMMARY
+Space topic = the topic with the most space words in its top 20 words.
+Sample 2 (exoplanet): its top topic, and the rank / probability of the space topic for it.
+==============================================================================
+  A  1,000 docs, no lemmatization              top topic 0 p=0.517 -> not space       | space topic 5: rank 5, p=0.007  (space, nasa, shuttle, orbit, mission, launch, earth)
+  B  1,000 docs, + lemmatization               top topic 8 p=0.831 -> SPACE (correct) | space topic 8: rank 1, p=0.831  (space, nasa, shuttle, mission, launch, orbit, satellite)
+  C  11,314 docs, no lemmatization             top topic 0 p=0.389 -> not space       | space topic 4: rank 2, p=0.336  (space, earth, nasa, launch)
+  D  11,314 docs, + lemmatization              top topic 2 p=0.495 -> not space       | space topic 0: rank 2, p=0.330  (space, launch)
+  E  11,314 docs, + lemmatization, 20 topics   top topic 12 p=0.724 -> SPACE (correct) | space topic 12: rank 1, p=0.724  (space, nasa, launch, earth, satellite, orbit, mission, moon, shuttle)
