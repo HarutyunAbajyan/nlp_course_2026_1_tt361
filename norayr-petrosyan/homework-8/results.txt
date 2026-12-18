@@ -1,0 +1,89 @@
+Homework 8 - LDA topic modeling
+
+Run these commands from the homework folder in a Python environment.
+
+    python3 -m pip install -r requirements.txt
+    python3 train.py
+    python3 label_topics.py
+    python3 inference.py
+
+Training uses the first 1,000 posts returned by scikit-learn for the training
+split of 20 Newsgroups. The model and dictionary are saved in models/.
+To use the names from this run, skip the labeling step. Running it again
+replaces topic_labels.json. Press Enter for a default name such as Topic 0.
+
+For a different document, run python3 inference.py "The team won the game."
+
+Training
+--------
+Training documents: 1000
+Vocabulary size: 2545
+Documents with no words left after filtering: 30
+
+Top 15 words per topic
+Topic 0: think, speed, year, car, insurance, mhz, time, way, new, cars, rate, course, years, group, engine
+Topic 1: god, people, true, argument, know, example, think, man, truth, conclusion, good, way, like, said, believe
+Topic 2: windows, com, thanks, father, program, like, son, spirit, period, file, problem, radius, list, know, mail
+Topic 3: armenian, people, armenians, turkish, genocide, soviet, government, russian, war, turks, time, muslim, population, jews, army
+Topic 4: jesus, people, matthew, know, like, time, little, course, god, said, john, day, king, new, david
+Topic 5: nasa, people, space, said, greek, israel, gun, shuttle, government, argument, killed, like, security, state, non
+Topic 6: max, scsi, space, new, orbit, church, launch, earth, time, word, greek, shuttle, note, stated, atmosphere
+Topic 7: health, use, data, users, image, images, medical, public, know, case, truth, period, disease, think, source
+Topic 8: know, team, like, game, believe, season, year, runs, players, games, think, win, better, time, league
+Topic 9: good, use, like, edu, know, thanks, problem, memory, excellent, help, key, card, think, missing, bit
+
+Five sample documents
+---------------------
+The percentages are estimated topic weights. Only the three largest weights
+are shown, so they can add up to less than 100%.
+
+Loaded topics
+ 0  Cars, insurance and speed
+ 1  Religion and logical arguments
+ 2  Windows and religion (mixed)
+ 3  Armenian history and politics
+ 4  Biblical figures and stories
+ 5  NASA and politics (mixed)
+ 6  Spaceflight and hardware (mixed)
+ 7  Health and medical data
+ 8  Team sports
+ 9  Computer hardware and support
+
+Document 1 - The new graphics card delivers amazing performance for gaming. The GPU can handle 4K...
+   51.74%  Cars, insurance and speed           think, speed, year, car, insurance
+   32.04%  Computer hardware and support       good, use, like, edu, know
+   13.06%  Team sports                         know, team, like, game, believe
+
+Document 2 - Scientists discovered a new exoplanet orbiting a distant star in the habitable zone....
+   60.31%  Spaceflight and hardware (mixed)    max, scsi, space, new, orbit
+   19.61%  Team sports                         know, team, like, game, believe
+   15.90%  Armenian history and politics       armenian, people, armenians, turkish, genocide
+
+Document 3 - The basketball team won the championship after an incredible final game. The players...
+   67.58%  Team sports                         know, team, like, game, believe
+   14.84%  Computer hardware and support       good, use, like, edu, know
+   14.24%  Biblical figures and stories        jesus, people, matthew, know, like
+
+Document 4 - Congress passed a new bill regarding healthcare reform. The president is expected to...
+   50.44%  Armenian history and politics       armenian, people, armenians, turkish, genocide
+   24.21%  Biblical figures and stories        jesus, people, matthew, know, like
+   22.66%  NASA and politics (mixed)           nasa, people, space, said, greek
+
+Document 5 - I love cooking Italian food at home. Pasta carbonara and margherita pizza are my...
+   55.83%  Team sports                         know, team, like, game, believe
+   23.94%  Religion and logical arguments      god, people, true, argument, know
+   13.89%  Health and medical data             health, use, data, users, image
+
+What the model picked up
+------------------------
+The basketball example mentions "team" twice, plus "game" and "players".
+All three words appear among the top 15 for Team sports. The model found
+this topic even though "basketball" itself was absent from the vocabulary.
+
+The graphics card example ranked hardware second. Words such as "GPU" and
+"gaming" were missing from the training sample. In the healthcare example,
+"healthcare" occurred in only one training post, below the five-post cutoff.
+
+The cooking example is a poor match. Only "love", "food", "home", "favorite"
+and "difference" survived the dictionary filter. There was no separate food
+topic among the ten, and the model gave the largest weight to Team sports.
