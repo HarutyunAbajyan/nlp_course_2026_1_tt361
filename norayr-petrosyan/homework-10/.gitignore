@@ -1,0 +1,7 @@
+models/
+nltk_data/
+*.model*
+*.kv*
+*.npy
+__pycache__/
+.venv/
