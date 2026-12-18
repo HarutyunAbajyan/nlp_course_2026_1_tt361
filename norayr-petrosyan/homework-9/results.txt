@@ -1,0 +1,51 @@
+Homework 9 - Armenian Word2Vec
+
+Run from this folder
+--------------------
+python3 -m pip install -r requirements.txt
+python3 Homework_9.py ilur-news-corpus.7z
+python3 Homework_9.py --query անձրև դրամ ֆուտբոլ
+
+The second command also accepts the extracted ilur-news-corpus directory.
+Training saves models/armenian_word2vec.model. The last command loads it.
+
+Training
+--------
+Skip-gram predicts nearby words from a center word. Each word has a vector
+of 300 values. The context window is 5, with 15 negative samples and 20
+passes through the training sentences. Words seen fewer than 5 times in
+training are excluded. I used seed 42 and 4 workers. Parallel training can
+slightly change the scores between runs.
+
+The seven training folders contained 9,943 articles. After cleaning, 2 had
+no words and 464 repeated an earlier word sequence. The test folders had
+2,485 articles. I excluded 178 matches with training and 1 more duplicate
+within the test set. The test texts are used only to measure coverage.
+
+Results
+-------
+Unique training articles: 9,477
+Sentences: 95,138
+Word tokens before filtering: 1,333,064
+Vocabulary (at least 5 occurrences): 21,937
+Embedding matrix: (21937, 300)
+Unique held-out articles: 2,306
+Test token coverage: 283,080 / 309,539 (91.45%)
+
+Five nearest words by cosine similarity
+ֆուտբոլ: բասկետբոլ (0.552), անդրես (0.545), մեսսի (0.512), աթլետիկա (0.508), հարձակողական (0.500)
+անձրև: ամպրոպ (0.767), սպասվում (0.711), տեղումներ (0.708), կարճատև (0.700), անձրևներ (0.685)
+դրամ: մլրդ (0.642), առքը (0.591), ցենտ (0.581), դր (0.563), վաճառքինը (0.562)
+երևան: անապա (0.480), ստեփանակերտ (0.466), կազան (0.465), թբիլիսի (0.462), քաղաքի (0.459)
+թատրոն: տիկնիկային (0.652), մալյանի (0.575), թատրոնը (0.541), ստուդիան (0.531), ղափլանյանի (0.516)
+նախագահ: բախը (0.468), կիրսան (0.466), վերընտրվել (0.463), հիկեն (0.461), բակո (0.459)
+հրդեհ: բռնկվել (0.892), բերդավան (0.622), խճուղի (0.603), անտառում (0.600), նետվելով (0.599)
+
+Coverage counts how many word occurrences in the test articles have a
+vector in the training vocabulary. It does not measure semantic accuracy.
+
+For example, անձրև (rain) is close to ամպրոպ (thunderstorm) and տեղումներ
+(precipitation). The closest word to հրդեհ (fire) is բռնկվել (to break out).
+They occur in similar news reports even though one is a noun and the
+other is a verb. Some neighbors are specific names or places, such as
+Բերդավան for հրդեհ, so the list is not a list of synonyms.
