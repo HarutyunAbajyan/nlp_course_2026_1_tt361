@@ -1,0 +1,8 @@
+models/
+ilur-news-corpus/
+*.7z
+*.zip
+*.model*
+*.npy
+__pycache__/
+.venv/
