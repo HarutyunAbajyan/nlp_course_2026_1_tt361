@@ -1,0 +1,31 @@
+H = Happy, S = Sad. R = Red, G = Green, B = Blue.
+
+Initial distribution
+                   H           S
+Day 1       0.600000    0.400000
+
+Transition matrix (row = current mood, column = next mood)
+                   H           S
+H           0.654545    0.345455
+S           0.450000    0.550000
+
+Emission matrix (row = mood, column = shirt color)
+                   R           G           B
+H           0.719298    0.280702    0.000000
+S           0.000000    0.139535    0.860465
+
+Observed shirts: R B G
+Joint probability of the moods and the three shirt colors
+P(M1) * P(R|M1) * P(M2|M1) * P(B|M2) * P(M3|M2) * P(G|M3)
+
+H H H: 3/5 * 41/57 * 36/55 * 0 * 36/55 * 16/57     = 0.0000000000
+H H S: 3/5 * 41/57 * 36/55 * 0 * 19/55 * 6/43      = 0.0000000000
+H S H: 3/5 * 41/57 * 19/55 * 37/43 * 9/20 * 16/57  = 0.0162047402
+H S S: 3/5 * 41/57 * 19/55 * 37/43 * 11/20 * 6/43  = 0.0098453218
+S H H: 2/5 * 0 * 9/20 * 0 * 36/55 * 16/57          = 0.0000000000
+S H S: 2/5 * 0 * 9/20 * 0 * 19/55 * 6/43           = 0.0000000000
+S S H: 2/5 * 0 * 11/20 * 37/43 * 9/20 * 16/57      = 0.0000000000
+S S S: 2/5 * 0 * 11/20 * 37/43 * 11/20 * 6/43      = 0.0000000000
+
+Most likely moods: Happy -> Sad -> Happy
+Joint probability: 0.0162047402
