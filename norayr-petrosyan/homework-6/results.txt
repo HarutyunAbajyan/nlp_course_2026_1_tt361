@@ -1,0 +1,15 @@
+Unique messages: 5129
+Train: 4103  Test: 1026
+Accuracy: 98.05%
+              precision    recall  f1-score   support
+
+         ham      0.993     0.984     0.989       900
+        spam      0.896     0.952     0.923       126
+
+    accuracy                          0.981      1026
+   macro avg      0.944     0.968     0.956      1026
+weighted avg      0.981     0.981     0.981      1026
+
+Confusion matrix (rows = actual, columns = predicted, order = ham, spam)
+[[886  14]
+ [  6 120]]
