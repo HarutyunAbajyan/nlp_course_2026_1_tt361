@@ -1,0 +1,7 @@
+,GloVe,Word2Vec,FastText
+Exp1: OOV words with a vector (of 5),0,0,5
+Exp2: rank of 'teacher' for 'unteachable',49176,45270,20113
+Exp2: rank of 'computation' for 'recomputation',41904,36306,1
+Exp2: rank of 'natural' for 'unnaturalness',49691,46561,581
+Exp4: rank of 'computing',3621,136,1
+Exp4: rank of 'quickly',237,497,1
