@@ -1,0 +1,8 @@
+Preprocessing articles...
+Before removing rare words: 90910 sentences, 1342716 tokens, 86965 unique words
+After removing words with frequency < 5: 90562 sentences, 1240210 tokens, 21911 unique words
+
+Training Word2Vec (skip-gram, vector_size=300, window=5, negative=15, epochs=20)...
+Training took 411 seconds
+Vocabulary: 21911 words, vector size: 300
+Saved model to 'models/word2vec_hy.model'
